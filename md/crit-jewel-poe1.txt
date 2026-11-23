@@ -1,0 +1,7 @@
+viridian jewel;
+prefix - fracture 18% to Critical Strike Multiplier with One Handed Melee Weapons DamageAttackCritical
+harvest reforge crit to get two suffixes:
+15% to Melee Critical Strike Multiplier DamageAttackCritical
+15% to Critical Strike Multiplier with Elemental Skills DamageElementalCritical
+
+preyage to get open prefix, lock suffices, refoge speed until we hit claw t1, repeat on failure.
